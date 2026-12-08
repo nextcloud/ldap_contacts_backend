@@ -1,0 +1,7 @@
+{ "translations": {
+    "All contacts" : "Tots els contactes",
+    "Copy to address book" : "Copia a la llibreta d'adreces",
+    "LDAP Contacts Backend" : "Rerefons de contactes LDAP",
+    "LDAP backend for Nextcloud Contacts" : "Rerefons LDAP per als Contactes del Nextcloud"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
