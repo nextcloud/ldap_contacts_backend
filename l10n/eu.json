@@ -1,4 +1,7 @@
 { "translations": {
-    "All contacts" : "Kontaktu guztiak"
+    "All contacts" : "Kontaktu guztiak",
+    "Copy to address book" : "Kopiatu helbidetegi liburura",
+    "LDAP Contacts Backend" : "LDAP Kontaktu Backend-a",
+    "LDAP backend for Nextcloud Contacts" : "LDAP backend-a Nextcloud Kontaktuentzat"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
