@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "All contacts" : "Alla kontakter",
     "Copy to address book" : "Kopiera till adressboken",
-    "LDAP Contacts Backend" : "LDAP-serverdel för Kontakter",
-    "LDAP backend for Nextcloud Contacts" : "LDAP-serverdel för Nextcloud Kontakter"
+    "LDAP Contacts Backend" : "LDAP-bakände för Kontakter",
+    "LDAP backend for Nextcloud Contacts" : "LDAP-bakände för Nextcloud Kontakter"
 },
 "nplurals=2; plural=(n != 1);");
